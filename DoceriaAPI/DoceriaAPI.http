@@ -1,0 +1,6 @@
+@DoceriaAPI_HostAddress = http://localhost:5290
+
+GET {{DoceriaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
